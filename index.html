@@ -39,7 +39,7 @@ button:active{transform:scale(.97)}
 main{max-width:1100px;margin:0 auto;padding:16px max(4vw,12px) calc(110px + var(--sab));display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;align-items:start}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}
 .mhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
-.mhead h2{font-size:22px;font-weight:800}
+.mhead h2{font-size:22px;font-weight:800;white-space:nowrap}
 .nav{display:flex;gap:4px}
 .nav button{background:var(--soft);font-weight:600;min-width:44px;padding:0 12px}
 .grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
@@ -115,7 +115,8 @@ input[type=color]{padding:4px}
   .bars{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:3px}
   .bar{width:7px;height:7px;padding:0;border-radius:50%;font-size:0}
   .n{width:26px;height:26px;font-size:14px}
-  .mhead h2{font-size:20px}
+  .mhead h2{font-size:19px}
+  .nav button{min-width:40px;padding:0 10px}
 }
 @media(prefers-reduced-motion:no-preference){.veil.on .sheet{animation:up .2s ease-out}@keyframes up{from{transform:translateY(24px);opacity:0}}}
 @media(prefers-reduced-motion:reduce){.skel .day{animation:none}button:active{transform:none}}
